@@ -1,45 +1,71 @@
-#--------------------------#
-# Magento Default Files    #
-#--------------------------#
+############################################
+# MATLAB / Simulink (Desktop App)
+############################################
 
-/PATCH_*.sh
+# Autosave and backup files
+*.asv
+*.m~
+*.autosave
+*.mlx~
 
-/app/etc/local.xml
+# Simulink autosave / backup
+*.slx.autosave
+*.slx.bak
 
-/media/*
-!/media/.htaccess
+# Simulink cache and code generation
+slprj/
+codegen/
+*.slxc
+**/slprj/
+**/*.slxc
 
-!/media/customer
-/media/customer/*
-!/media/customer/.htaccess
+# MATLAB project & session files
+*.prj
+*.mat~
 
-!/media/dhl
-/media/dhl/*
-!/media/dhl/logo.jpg
+############################################
+# MATLAB Live Editor temporary data
+############################################
 
-!/media/downloadable
-/media/downloadable/*
-!/media/downloadable/.htaccess
+*.mlx.autosave
+*.mlx.bak
 
-!/media/xmlconnect
-/media/xmlconnect/*
+############################################
+# OS generated files
+############################################
 
-!/media/xmlconnect/custom
-/media/xmlconnect/custom/*
-!/media/xmlconnect/custom/ok.gif
+# macOS
+.DS_Store
 
-!/media/xmlconnect/original
-/media/xmlconnect/original/*
-!/media/xmlconnect/original/ok.gif
+# Windows
+Thumbs.db
+Desktop.ini
 
-!/media/xmlconnect/system
-/media/xmlconnect/system/*
-!/media/xmlconnect/system/ok.gif
+############################################
+# Figures (regenerable)
+############################################
 
-/var/*
-!/var/.htaccess
+*.fig
 
-!/var/package
-/var/package/*
-!/var/package/*.xml
+############################################
+# Editors / IDEs (if someone uses them)
+############################################
 
+.vscode/
+.idea/
+
+############################################
+# Reports (keep final versions)
+############################################
+
+# Word temporary files
+~$*.docx
+
+# LaTeX build files (if used)
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
